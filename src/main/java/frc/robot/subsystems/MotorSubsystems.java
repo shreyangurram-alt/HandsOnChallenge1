@@ -21,11 +21,11 @@ public class MotorSubsystems extends SubsystemBase {
         motor.set(0);
     }
 
-    public Command forwardsCommand() {
+    public Command forwardsCommand() { // Create a command that runs the motor forward when executed and stops it when interrupted or finished
        return runEnd(this::forward, this::stop);
     }
 
-    public Command reverseCommand() {
+    public Command reverseCommand() { // Create a command that runs the motor in reverse when executed and stops it when interrupted or finished
         return runEnd(this::reverse, this::stop);
     }
 }
