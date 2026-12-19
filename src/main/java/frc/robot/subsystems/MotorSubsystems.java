@@ -21,7 +21,7 @@ public class MotorSubsystems extends SubsystemBase {
         motor.set(0);
     }
 
-    public Command forwardsCommand() { // Create a command that runs the motor forward when executed and stops it when interrupted or finished
+    public Command forwardCommand() { // Create a command that runs the motor forward when executed and stops it when interrupted or finished
        return runEnd(this::forward, this::stop);
     }
 
